@@ -38,7 +38,6 @@ jobs:
             --password-stdin
         #Create .npmrc for GitHub Packages
       - name: Create .npmrc
-        if: ${{ secrets.NODE_AUTH_TOKEN != '' }}
         run: |
           cat > .npmrc <<EOF
           @akfa-uz:registry=https://npm.pkg.github.com

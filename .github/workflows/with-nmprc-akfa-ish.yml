@@ -57,10 +57,10 @@ jobs:
 
   deploy:
     runs-on: ${{
-      github.ref_name == 'main' && 'akfa_ish' ||
-      github.ref_name == 'master' && 'akfa_ish' ||
-      github.ref_name == 'dev' && 'dev_akfa_ish' ||
-      github.ref_name == 'dev-02' && 'dev_akfa_ish'
+      github.ref_name == 'main' && 'edu-runner' ||
+      github.ref_name == 'master' && 'edu-runner' ||
+      github.ref_name == 'dev' && 'dev-runner' ||
+      github.ref_name == 'dev-02' && 'dev-runner'
       }}
     needs: build-and-push
     steps:

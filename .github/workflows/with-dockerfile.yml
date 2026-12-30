@@ -18,7 +18,7 @@ on:
 jobs:
   build-and-push:
     name: Build and Push Docker Image
-    runs-on: edu-runner
+    runs-on: ubuntu-latest
     outputs:
       image: ${{ steps.build-and-push.outputs.image }}
 
